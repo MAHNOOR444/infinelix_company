@@ -90,7 +90,36 @@ function Contact() {
 }
 
 export function Footer() {
-  return <footer className="footer wrap"><Brand /><span>Thoughtful technology. Meaningful impact.</span><span>© {new Date().getFullYear()} Infinelix</span></footer>
+  return (
+    <footer className="site-footer">
+      <div className="footer-shell wrap">
+        <div className="footer-main">
+          <div className="footer-brand">
+            <Brand />
+            <p>Mobile apps, web platforms &amp; custom software.</p>
+          </div>
+
+          <div className="footer-contact-inline">
+            <a className="footer-contact-item" href="mailto:afnanwaxir5@gmail.com">
+              <Mail size={14} />
+              <span>afnanwaxir5@gmail.com</span>
+            </a>
+            <a className="footer-contact-item" href={whatsapp} target="_blank" rel="noreferrer">
+              <MessageCircle size={14} />
+              <span>+92 329 5287902</span>
+            </a>
+          </div>
+        </div>
+
+        <div className="footer-bottom">
+          <span>© {new Date().getFullYear()} Infinelix. All rights reserved.</span>
+          <a className="footer-top-link" href="/#top">
+            Back to top <ArrowUpRight size={13} />
+          </a>
+        </div>
+      </div>
+    </footer>
+  )
 }
 
 export default function HomePage() {

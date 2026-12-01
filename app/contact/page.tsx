@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowUpRight, Clock3, Code2, Mail, MessageCircle } from 'luc
 import { Footer, Header } from '@/components/home-page'
 
 export const metadata: Metadata = {
-  title: 'Start a Project | Infinelix',
+  title: 'Contact | Infinelix',
   description: 'Reach out to Infinelix to discuss your mobile app, web platform, or custom software project.',
 }
 

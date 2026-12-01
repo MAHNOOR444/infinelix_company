@@ -3,25 +3,18 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Infinelix — Infinite Ideas. Exceptional Digital Solutions.',
+  title: 'Infinelix',
   description: 'Infinelix designs, develops and launches high-quality mobile apps, web platforms and custom software that create real business value.',
-  generator: 'v0.app',
+  applicationName: 'Infinelix',
   icons: {
     icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
       {
         url: '/icon.svg',
         type: 'image/svg+xml',
       },
     ],
-    apple: '/apple-icon.png',
+    shortcut: '/icon.svg',
+    apple: '/icon.svg',
   },
 }
 

@@ -32,6 +32,10 @@ const services = [
 const projects = [
   { mark: 'L', title: 'Lé Inspa', category: 'Wellness · Booking', text: 'A premium wellness and beauty platform for booking spa and self-care services.', tone: 'rose', screen: 'Book a little time for you', detail: 'Spa · Skin · Massage' },
   { mark: 'M', title: 'Mokafati', category: 'Rewards · Loyalty', text: 'A loyalty and rewards application that helps businesses engage and retain customers.', tone: 'violet', screen: 'A little more rewarding', detail: 'Your points, your perks' },
+  { mark: 'O', title: 'Online', category: 'Messaging · Saudi Arabia', text: 'A real-time chat and calling app built like WhatsApp for seamless messaging in Saudi Arabia.', tone: 'emerald', screen: 'Chat & call without limits', detail: 'Chats · Voice · Media' },
+  { mark: 'N', title: 'Nova Slots', category: 'Gaming · Arcade', text: 'An engaging mobile gaming app packed with interactive slot games, challenges, and daily rewards.', tone: 'amber', screen: 'Play, spin & win rewards', detail: 'Games · Bonus · Spin' },
+  { mark: 'S', title: 'Soundwave', category: 'Music · Streaming', text: 'A modern audio streaming app like Spotify for discovering tracks, playlists, and podcasts.', tone: 'cyan', screen: 'Your music, non-stop', detail: 'Mixes · Radio · Audio' },
+  { mark: 'T', title: 'Tradingbot', category: 'AI · Trading Bot', text: 'A trained automated trading bot that analyzes market trends and executes smart trades 24/7.', tone: 'indigo', screen: 'Smart automated trading', detail: 'Signals · AI · Markets' },
 ]
 
 function Brand() {
